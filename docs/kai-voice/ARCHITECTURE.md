@@ -1,4 +1,6 @@
-# Kai Voice: macOS architecture
+# Kai Voice: product scope and design summary
+
+**Build from [SPEC.md](SPEC.md), not from this overview.**
 
 Status: reviewed design only. Nothing here enables recording or export. Target: one English speech model for v1, two capture modes, no inference server to operate.
 
